@@ -1,0 +1,312 @@
+/* =====================
+   APP BACKGROUND
+===================== */
+.app-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  padding: 20px;
+}
+
+/* =====================
+   DASHBOARD CARD
+===================== */
+.dashboard {
+  max-width: 1000px;
+  margin: auto;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* =====================
+   HEADER
+===================== */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dashboard-header h2 {
+  font-size: 22px;
+  color: #1f2937;
+}
+
+.add-btn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #4338ca;
+}
+
+/* =====================
+   TOOLBAR
+===================== */
+.toolbar {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.toolbar input,
+.toolbar select {
+  flex: 1;
+  min-width: 160px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+}
+
+/* =====================
+   TASK GRID
+===================== */
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+/* =====================
+   TASK CARD
+===================== */
+.task-card {
+  background: #f9fafb;
+  border-radius: 14px;
+  padding: 16px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.task-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.task-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-top h4 {
+  font-size: 15px;
+  color: #111827;
+}
+
+/* =====================
+   STATUS BADGE
+===================== */
+.badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.badge.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge.completed {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* =====================
+   TASK ACTIONS
+===================== */
+.task-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+}
+
+.task-actions button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+  color: #2563eb;
+}
+
+.task-actions .danger {
+  color: #dc2626;
+}
+
+/* =====================
+   PAGINATION
+===================== */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+/* =====================
+   EMPTY STATE
+===================== */
+.empty-text {
+  text-align: center;
+  color: #6b7280;
+  margin: 40px 0;
+}
+
+/* =====================
+   MODAL OVERLAY
+===================== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+/* =====================
+   MODAL BOX
+===================== */
+.modal-box {
+  position: relative;
+  background: #ffffff;
+  padding: 24px 20px 20px;
+  border-radius: 18px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+  animation: modalFadeIn 0.25s ease;
+}
+
+@keyframes modalFadeIn {
+  from {
+    transform: translateY(10px) scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+/* =====================
+   GREEN CLOSE BUTTON
+===================== */
+.modal-close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 12px rgba(34, 197, 94, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.modal-close-btn:hover {
+  transform: scale(1.12);
+  box-shadow: 0 10px 18px rgba(34, 197, 94, 0.6);
+}
+
+/* =====================
+   ADD TASK MODAL
+===================== */
+.add-task-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.modal-title {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.add-task-modal label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.add-task-modal input,
+.add-task-modal select {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+}
+
+/* =====================
+   PRIMARY BUTTON
+===================== */
+.primary-btn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background: #4338ca;
+}
+
+.full-btn {
+  width: 100%;
+}
+
+/* =====================
+   MOBILE RESPONSIVE
+===================== */
+@media (max-width: 640px) {
+  .dashboard {
+    padding: 16px;
+  }
+
+  .dashboard-header h2 {
+    font-size: 18px;
+  }
+
+  .add-btn {
+    width: 100%;
+  }
+
+  .pagination {
+    gap: 8px;
+  }
+
+  .modal-box {
+    max-width: 100%;
+    border-radius: 16px;
+  }
+
+  .modal-close-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+}
